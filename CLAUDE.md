@@ -64,3 +64,11 @@ agentic sequences across many interconnected files. Use it for:
 Don't use Fable for single-file/single-module work regardless of stakes — that's Opus's job. Fable
 needs **explicit per-turn user approval for any implementation use**; critique/review stays
 default-on.
+
+## Consulting Codex
+
+The shared `codex-consult` skill (user level) has the invocation and the gotchas. For this repo:
+
+For AltTracker specifically, good things to hand Codex: the `Core.lua` sync/wire-protocol logic,
+a serialization-format or protocol-version change, a `BisData`/scanner change, or a plan that
+touches SavedVariables back-compat — paste the relevant code/paths and ask what breaks.
